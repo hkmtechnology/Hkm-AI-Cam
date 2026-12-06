@@ -1,0 +1,30 @@
+# Gradle / Android build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+captures/
+local.properties
+
+# Android Studio / IntelliJ IDE files
+.idea/
+*.iml
+.navigation/
+.cxx/
+.externalNativeBuild/
+
+# Generated binaries / signing
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jks
+*.keystore
+
+# Logs & OS files
+*.log
+hs_err_pid*
+.DS_Store
+Thumbs.db
