@@ -6,6 +6,7 @@ app/build/
 */build/
 captures/
 local.properties
+keystore.properties
 
 # Android Studio / IntelliJ IDE files
 .idea/
